@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 120" width="860" height="120" role="img" aria-label="Live GitHub Stats for oguzhan-yildirim">
+  <defs>
+    <clipPath id="statsClip">
+      <rect x="1" y="1" width="858" height="118" rx="16"/>
+    </clipPath>
+    <linearGradient id="statsBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="100%" stop-color="#111726"/>
+    </linearGradient>
+    <linearGradient id="statsBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#242C3D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.34"/>
+    </linearGradient>
+    <radialGradient id="statsAuraWarm" cx="0.08" cy="0.15" r="0.45">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E8743B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="statsAuraCool" cx="0.92" cy="0.88" r="0.48">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="statsDotGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#statsClip)">
+    <rect x="0" y="0" width="860" height="120" fill="url(#statsBg)"/>
+    <rect x="0" y="0" width="860" height="120" fill="url(#statsAuraWarm)"/>
+    <rect x="0" y="0" width="860" height="120" fill="url(#statsAuraCool)"/>
+
+    <!-- Header bar -->
+    <circle cx="26" cy="18" r="6" fill="url(#statsDotGlow)"/>
+    <circle cx="26" cy="18" r="2.6" fill="#34D399"/>
+    <text x="37" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.2" fill="#94A3B8">LIVE GITHUB SNAPSHOT</text>
+    <text x="840" y="21.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">updated 2026-12-06 UTC</text>
+
+    <!-- 5 KPI tiles -->
+    <g transform="translate(20, 34)">
+      <rect x="0" y="0" width="156" height="72" rx="11" fill="#121929" fill-opacity="0.92" stroke="#232D42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="32" height="2" rx="1" fill="#E8743B" opacity="0.88"/>
+      <text x="14" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">7</text>
+      <text x="14" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#CBD5E1">Public Repos</text>
+      <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" fill="#6F7E99">7 original source</text>
+    </g>
+    <g transform="translate(186, 34)">
+      <rect x="0" y="0" width="156" height="72" rx="11" fill="#121929" fill-opacity="0.92" stroke="#232D42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="32" height="2" rx="1" fill="#38BDF8" opacity="0.88"/>
+      <text x="14" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">5</text>
+      <text x="14" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#CBD5E1">Open-Source Suite</text>
+      <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" fill="#6F7E99">MCP Apps · MIT</text>
+    </g>
+    <g transform="translate(352, 34)">
+      <rect x="0" y="0" width="156" height="72" rx="11" fill="#121929" fill-opacity="0.92" stroke="#232D42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="32" height="2" rx="1" fill="#34D399" opacity="0.88"/>
+      <text x="14" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">48</text>
+      <text x="14" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#CBD5E1">Automated Tests</text>
+      <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" fill="#6F7E99">Vitest · CI verified</text>
+    </g>
+    <g transform="translate(518, 34)">
+      <rect x="0" y="0" width="156" height="72" rx="11" fill="#121929" fill-opacity="0.92" stroke="#232D42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="32" height="2" rx="1" fill="#F59E0B" opacity="0.88"/>
+      <text x="14" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">47</text>
+      <text x="14" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#CBD5E1">MCP Tools Shipped</text>
+      <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" fill="#6F7E99">SEP-1865 + CLI</text>
+    </g>
+    <g transform="translate(684, 34)">
+      <rect x="0" y="0" width="156" height="72" rx="11" fill="#121929" fill-opacity="0.92" stroke="#232D42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="32" height="2" rx="1" fill="#F08A55" opacity="0.88"/>
+      <text x="14" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">0</text>
+      <text x="14" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#CBD5E1">Total Stars</text>
+      <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" fill="#6F7E99">0 followers · 0 forks</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="858" height="118" rx="16" fill="none" stroke="url(#statsBorder)" stroke-width="1"/>
+</svg>

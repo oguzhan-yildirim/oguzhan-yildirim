@@ -1,0 +1,88 @@
+<div align="center">
+
+<img width="100%" src="./assets/banner.svg" alt="Oğuzhan Yıldırım — Builder · AI Agent Tooling & MCP Apps · Open Source" />
+
+<br />
+
+<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 5 open-source MCP Apps" /></a>
+
+<br />
+<br />
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+<br />
+
+<img width="100%" src="./assets/sec-about.svg" alt="About" />
+
+<br />
+
+<img width="100%" src="./assets/about.svg" alt="About Oğuzhan Yıldırım — I build the missing layer for AI coding agents" />
+
+<br />
+
+<img width="100%" src="./assets/principles.svg" alt="Engineering Principles — Security-first by default, Local-first zero telemetry, Tested and multi-surface" />
+
+<br />
+<br />
+
+<img width="100%" src="./assets/sec-focus.svg" alt="Current focus" />
+
+<br />
+
+<img width="100%" src="./assets/focus.svg" alt="Current focus — MCP Apps, Agent Security & Auditing, Cross-Agent Workflows, Open-Source DevTools" />
+
+<br />
+<br />
+
+<img width="100%" src="./assets/sec-projects.svg" alt="Open-source suite" />
+
+<br />
+
+<a href="https://github.com/oguzhan-yildirim/find-my-skill"><img width="32%" src="./assets/card-find-my-skill.svg" alt="find-my-skill — Skill Registry MCP App" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/mcp-xray"><img width="32%" src="./assets/card-mcp-xray.svg" alt="mcp-xray — Context Profiler & Security Auditor" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/agent-blackbox"><img width="32%" src="./assets/card-agent-blackbox.svg" alt="agent-blackbox — AI Agent Session Flight Recorder" /></a>
+
+<br />
+
+<a href="https://github.com/oguzhan-yildirim/skill-doctor"><img width="32%" src="./assets/card-skill-doctor.svg" alt="skill-doctor — AI Agent Skill & Rule Conflict Linter" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/mcp-switchboard"><img width="32%" src="./assets/card-mcp-switchboard.svg" alt="mcp-switchboard — MCP Profile Switcher & Cross-Agent Sync" /></a>
+
+<br />
+<br />
+
+<img width="100%" src="./assets/sec-activity.svg" alt="Activity & languages" />
+
+<br />
+
+<img width="100%" src="./assets/generated/stats.svg" alt="Live GitHub Stats for oguzhan-yildirim" />
+
+<br />
+
+<img width="100%" src="./assets/generated/langs.svg" alt="Language Breakdown across oguzhan-yildirim repositories" />
+
+<br />
+
+<img width="100%" src="./assets/generated/snake.svg" alt="Contribution Activity Snake" />
+
+<br />
+<br />
+
+<img width="100%" src="./assets/sec-stack.svg" alt="Toolbox" />
+
+<br />
+
+<img width="100%" src="./assets/stack.svg" alt="Toolbox — Languages, Agents & MCP, Frontend & Build, Quality & Ops" />
+
+<br />
+<br />
+
+<img width="100%" src="./assets/sec-connect.svg" alt="Connect" />
+
+<br />
+
+<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 5 open-source MCP Apps" /></a>
+
+<br />
+<br />
+
+<img width="100%" src="./assets/footer.svg" alt="Tools that respect your context window — build · audit · document · ship" />
+
+</div>

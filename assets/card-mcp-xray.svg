@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 164" width="276" height="164" role="img" aria-label="mcp-xray — Context Profiler &amp; Security Auditor">
+  <defs>
+    <clipPath id="cXrayClip"><rect x="1" y="1" width="274" height="162" rx="15"/></clipPath>
+    <linearGradient id="cXrayBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="100%" stop-color="#111726"/>
+    </linearGradient>
+    <linearGradient id="cXrayBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.48"/>
+      <stop offset="46%" stop-color="#242C3D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#242C3D" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="cXrayTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cXrayAura" cx="0.12" cy="0.08" r="0.68">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cXrayDot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#cXrayClip)">
+    <rect x="0" y="0" width="276" height="164" fill="url(#cXrayBg)"/>
+    <rect x="0" y="0" width="276" height="164" fill="url(#cXrayAura)"/>
+    <line x1="16" y1="1.5" x2="184" y2="1.5" stroke="url(#cXrayTop)" stroke-width="1.4"/>
+
+    <!-- Eyebrow + link arrow -->
+    <circle cx="22" cy="22" r="7" fill="url(#cXrayDot)"/>
+    <circle cx="22" cy="22" r="2.8" fill="#38BDF8"/>
+    <text x="33" y="25.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.2" fill="#38BDF8">CONTEXT PROFILER</text>
+    <path d="M 248 25 L 256 17 M 250 17 L 256 17 L 256 23" fill="none" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Title -->
+    <text x="18" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#F8FAFC">mcp-xray</text>
+
+    <!-- 3-line description -->
+    <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9BA9C2">Measure per-tool token tax, startup</text>
+    <text x="18" y="90.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9BA9C2">latency, collisions &amp; MCP</text>
+    <text x="18" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9BA9C2">tool-poisoning attacks.</text>
+
+    <line x1="18" y1="121" x2="258" y2="121" stroke="#1E273B" stroke-width="1"/>
+
+    <!-- Bottom tags -->
+    <rect x="18" y="130" width="34" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="35" y="143.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#BAE6FD">TS</text>
+
+    <rect x="58" y="130" width="66" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+    <text x="91" y="143.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">Security</text>
+
+    <rect x="130" y="130" width="40" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+    <text x="150" y="143.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">CLI</text>
+
+    <!-- Subtle pulse/scan glyph bottom right -->
+    <g transform="translate(242, 134)" fill="none" stroke="#475569" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="0.5 6.5 3.5 6.5 5.5 2 8 11 10 6.5 13 6.5"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="274" height="162" rx="15" fill="none" stroke="url(#cXrayBorder)" stroke-width="1"/>
+</svg>

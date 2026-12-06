@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 164" width="276" height="164" role="img" aria-label="mcp-switchboard — MCP Profile Switcher &amp; Cross-Agent Sync">
+  <defs>
+    <clipPath id="cSwClip"><rect x="1" y="1" width="274" height="162" rx="15"/></clipPath>
+    <linearGradient id="cSwBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="100%" stop-color="#111726"/>
+    </linearGradient>
+    <linearGradient id="cSwBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.46"/>
+      <stop offset="50%" stop-color="#242C3D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="cSwTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cSwAura1" cx="0.12" cy="0.08" r="0.60">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E8743B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cSwAura2" cx="0.92" cy="0.92" r="0.55">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cSwDot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#F08A55" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#F08A55" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#cSwClip)">
+    <rect x="0" y="0" width="276" height="164" fill="url(#cSwBg)"/>
+    <rect x="0" y="0" width="276" height="164" fill="url(#cSwAura1)"/>
+    <rect x="0" y="0" width="276" height="164" fill="url(#cSwAura2)"/>
+    <line x1="16" y1="1.5" x2="220" y2="1.5" stroke="url(#cSwTop)" stroke-width="1.4"/>
+
+    <!-- Eyebrow + link arrow -->
+    <circle cx="22" cy="22" r="7" fill="url(#cSwDot)"/>
+    <circle cx="22" cy="22" r="2.8" fill="#F08A55"/>
+    <text x="33" y="25.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.2" fill="#F08A55">PROFILE SYNC</text>
+    <path d="M 248 25 L 256 17 M 250 17 L 256 17 L 256 23" fill="none" stroke="#38BDF8" stroke-opacity="0.78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Title -->
+    <text x="18" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2" fill="#F8FAFC">mcp-switchboard</text>
+
+    <!-- 3-line description -->
+    <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9BA9C2">One-click MCP profiles, dry-run</text>
+    <text x="18" y="90.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9BA9C2">diffs, rollback backups &amp; cross-</text>
+    <text x="18" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9BA9C2">agent config sync.</text>
+
+    <line x1="18" y1="121" x2="258" y2="121" stroke="#1E273B" stroke-width="1"/>
+
+    <!-- Bottom tags -->
+    <rect x="18" y="130" width="34" height="21" rx="10.5" fill="#E8743B" fill-opacity="0.12" stroke="#E8743B" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="35" y="143.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#FDBA97">TS</text>
+
+    <rect x="58" y="130" width="76" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+    <text x="96" y="143.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">TOML/JSON</text>
+
+    <rect x="140" y="130" width="46" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.11" stroke="#38BDF8" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="163" y="143.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#BAE6FD">Sync</text>
+
+    <!-- Subtle toggle switches glyph bottom right -->
+    <g transform="translate(242, 134)" fill="none" stroke="#475569" stroke-width="1.3" stroke-linecap="round">
+      <rect x="0.5" y="1" width="12" height="5" rx="2.5"/>
+      <circle cx="9.5" cy="3.5" r="1.3" fill="#475569"/>
+      <rect x="0.5" y="8" width="12" height="5" rx="2.5"/>
+      <circle cx="3.5" cy="10.5" r="1.3" fill="#475569"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="274" height="162" rx="15" fill="none" stroke="url(#cSwBorder)" stroke-width="1"/>
+</svg>

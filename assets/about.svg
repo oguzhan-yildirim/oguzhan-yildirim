@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 185" width="860" height="185" role="img" aria-label="About Oğuzhan Yıldırım — I build the missing layer for AI coding agents">
+  <defs>
+    <clipPath id="aboutClip">
+      <rect x="1" y="1" width="858" height="183" rx="16"/>
+    </clipPath>
+    <linearGradient id="aboutBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="100%" stop-color="#111726"/>
+    </linearGradient>
+    <linearGradient id="aboutBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.34"/>
+      <stop offset="40%" stop-color="#242C3D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.30"/>
+    </linearGradient>
+    <radialGradient id="aboutWarm" cx="0.1" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E8743B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aboutCool" cx="0.92" cy="0.88" r="0.48">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="monogramGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8743B"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="monogramText" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <radialGradient id="monogramHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0D1119" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vDivider" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#242C3D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2A364E" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#242C3D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#aboutClip)">
+    <rect x="0" y="0" width="860" height="185" fill="url(#aboutBg)"/>
+    <rect x="0" y="0" width="860" height="185" fill="url(#aboutWarm)"/>
+    <rect x="0" y="0" width="860" height="185" fill="url(#aboutCool)"/>
+
+    <!-- Left Orbital OY Monogram -->
+    <g transform="translate(96, 92.5)">
+      <circle cx="0" cy="0" r="64" fill="url(#monogramHalo)"/>
+      <circle cx="0" cy="0" r="60" fill="none" stroke="#28354D" stroke-width="1" stroke-dasharray="3 5" opacity="0.85"/>
+      <circle cx="0" cy="0" r="46" fill="none" stroke="url(#monogramGrad)" stroke-width="1" opacity="0.5"/>
+
+      <!-- Highlighted orbital arcs -->
+      <path d="M 32.5 -32.5 A 46 46 0 0 1 44.5 11.9" fill="none" stroke="#E8743B" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+      <path d="M -38.8 24.8 A 46 46 0 0 1 -41.2 -20.5" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+
+      <!-- Core monogram disc -->
+      <circle cx="0" cy="0" r="34" fill="#0F1523" stroke="url(#monogramGrad)" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="29" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+      <text x="0" y="9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4" fill="url(#monogramText)">OY</text>
+
+      <!-- Satellite dots -->
+      <circle cx="48.5" cy="-35.2" r="3.4" fill="#E8743B" stroke="#0D1119" stroke-width="1.1"/>
+      <circle cx="-41.0" cy="21.2" r="3.0" fill="#38BDF8" stroke="#0D1119" stroke-width="1.1"/>
+    </g>
+
+    <!-- Subtle Vertical Divider -->
+    <line x1="186" y1="24" x2="186" y2="161" stroke="url(#vDivider)" stroke-width="1"/>
+
+    <!-- Right Editorial Block -->
+    <g>
+      <text x="214" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#E8743B">about me</text>
+      <text x="214" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">I build the missing layer for AI coding agents</text>
+
+      <text x="214" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">I build interactive MCP Apps, static security scanners, session flight recorders,</text>
+      <text x="214" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">and cross-agent config profilers for Antigravity, Claude Code, Cursor &amp; Codex.</text>
+      <text x="214" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">Focused on local-first execution, zero telemetry, and clean developer ergonomics.</text>
+
+      <!-- 4 Bottom Pill Badges -->
+      <!-- Pill 1: Turkey · remote -->
+      <g transform="translate(214, 140)">
+        <rect x="0" y="0" width="114" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
+        <circle cx="13" cy="12.5" r="2.6" fill="#E8743B"/>
+        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">Turkey · remote</text>
+      </g>
+
+      <!-- Pill 2: Local-first · zero telemetry -->
+      <g transform="translate(336, 140)">
+        <rect x="0" y="0" width="166" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
+        <circle cx="13" cy="12.5" r="2.6" fill="#34D399"/>
+        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">Local-first · zero telemetry</text>
+      </g>
+
+      <!-- Pill 3: Antigravity · Claude · Cursor · Codex -->
+      <g transform="translate(510, 140)">
+        <rect x="0" y="0" width="234" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
+        <circle cx="13" cy="12.5" r="2.6" fill="#38BDF8"/>
+        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">Antigravity · Claude · Cursor · Codex</text>
+      </g>
+
+      <!-- Pill 4: TR · EN -->
+      <g transform="translate(752, 140)">
+        <rect x="0" y="0" width="74" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
+        <circle cx="13" cy="12.5" r="2.6" fill="#F59E0B"/>
+        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">TR · EN</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="858" height="183" rx="16" fill="none" stroke="url(#aboutBorder)" stroke-width="1"/>
+</svg>

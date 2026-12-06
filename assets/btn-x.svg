@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 62" width="264" height="62" role="img" aria-label="X / Twitter — @claudenciaga">
+  <defs>
+    <clipPath id="btnXClip">
+      <rect x="1" y="1" width="262" height="60" rx="14"/>
+    </clipPath>
+    <linearGradient id="btnXBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="100%" stop-color="#121827"/>
+    </linearGradient>
+    <linearGradient id="btnXBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#242C3D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#242C3D" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="btnXAura" cx="0.14" cy="0.2" r="0.65">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#btnXClip)">
+    <rect x="0" y="0" width="264" height="62" fill="url(#btnXBg)"/>
+    <rect x="0" y="0" width="264" height="62" fill="url(#btnXAura)"/>
+
+    <!-- Icon container -->
+    <rect x="13" y="13" width="36" height="36" rx="10" fill="#38BDF8" fill-opacity="0.11" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1"/>
+    <!-- Crisp X glyph -->
+    <path d="M 24.4 24 L 29.8 31.1 L 24.3 38 L 26.2 38 L 30.7 32.3 L 35.0 38 L 38.6 38 L 32.9 30.5 L 38.1 24 L 36.2 24 L 32.0 29.3 L 28.0 24 Z M 26.6 25.3 L 27.6 25.3 L 36.4 36.7 L 35.4 36.7 Z" fill="#38BDF8"/>
+
+    <!-- Labels -->
+    <text x="59" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F6FC">X / Twitter</text>
+    <text x="59" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#8B98B1">@claudenciaga</text>
+
+    <!-- Corner arrow -->
+    <path d="M 241 35 L 249 27 M 243 27 L 249 27 L 249 33" fill="none" stroke="#38BDF8" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="1" y="1" width="262" height="60" rx="14" fill="none" stroke="url(#btnXBorder)" stroke-width="1"/>
+</svg>

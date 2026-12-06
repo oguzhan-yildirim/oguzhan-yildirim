@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 206" width="860" height="206" role="img" aria-label="Toolbox — Languages, Agents &amp; MCP, Frontend &amp; Build, Quality &amp; Ops">
+  <defs>
+    <clipPath id="stackClip">
+      <rect x="1" y="1" width="858" height="204" rx="16"/>
+    </clipPath>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="100%" stop-color="#111726"/>
+    </linearGradient>
+    <linearGradient id="stackBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#242C3D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E8743B" stop-opacity="0.30"/>
+    </linearGradient>
+    <radialGradient id="stackAuraCool" cx="0.1" cy="0.12" r="0.45">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stackAuraWarm" cx="0.92" cy="0.9" r="0.45">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E8743B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#stackClip)">
+    <rect x="0" y="0" width="860" height="206" fill="url(#stackBg)"/>
+    <rect x="0" y="0" width="860" height="206" fill="url(#stackAuraCool)"/>
+    <rect x="0" y="0" width="860" height="206" fill="url(#stackAuraWarm)"/>
+
+    <!-- Row 1: Languages -->
+    <g transform="translate(0, 21)">
+      <circle cx="24" cy="14" r="3" fill="#E8743B"/>
+      <text x="36" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#94A3B8">Languages</text>
+
+      <rect x="164" y="0" width="88" height="28" rx="14" fill="#E8743B" fill-opacity="0.10" stroke="#E8743B" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="208" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#FDE8DC">TypeScript</text>
+
+      <rect x="260" y="0" width="86" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="303" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">JavaScript</text>
+
+      <rect x="354" y="0" width="72" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="390" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Node.js</text>
+
+      <rect x="434" y="0" width="92" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="480" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">HTML / CSS</text>
+
+      <rect x="534" y="0" width="52" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="560" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">SQL</text>
+
+      <rect x="594" y="0" width="58" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="623" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Bash</text>
+    </g>
+
+    <line x1="22" y1="58" x2="838" y2="58" stroke="#1E273B" stroke-width="1"/>
+
+    <!-- Row 2: Agents & MCP -->
+    <g transform="translate(0, 67)">
+      <circle cx="24" cy="14" r="3" fill="#38BDF8"/>
+      <text x="36" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#94A3B8">Agents &amp; MCP</text>
+
+      <rect x="164" y="0" width="152" height="28" rx="14" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="240" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E0F2FE">Model Context Protocol</text>
+
+      <rect x="323" y="0" width="142" height="28" rx="14" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="394" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E0F2FE">MCP Apps (SEP-1865)</text>
+
+      <rect x="472" y="0" width="132" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="538" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#D4DEEE">Antigravity Plugins</text>
+
+      <rect x="611" y="0" width="90" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="656" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#D4DEEE">Claude Code</text>
+
+      <rect x="708" y="0" width="60" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="738" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#D4DEEE">Cursor</text>
+
+      <rect x="775" y="0" width="58" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="804" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#D4DEEE">Codex</text>
+    </g>
+
+    <line x1="22" y1="104" x2="838" y2="104" stroke="#1E273B" stroke-width="1"/>
+
+    <!-- Row 3: Frontend & Build -->
+    <g transform="translate(0, 113)">
+      <circle cx="24" cy="14" r="3" fill="#F59E0B"/>
+      <text x="36" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#94A3B8">Frontend &amp; Build</text>
+
+      <rect x="164" y="0" width="76" height="28" rx="14" fill="#F59E0B" fill-opacity="0.10" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="202" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#FEF3C7">React 19</text>
+
+      <rect x="248" y="0" width="54" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="275" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Vite</text>
+
+      <rect x="310" y="0" width="150" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="385" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">vite-plugin-singlefile</text>
+
+      <rect x="468" y="0" width="70" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="503" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">esbuild</text>
+
+      <rect x="546" y="0" width="102" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="597" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">SVG Systems</text>
+    </g>
+
+    <line x1="22" y1="150" x2="838" y2="150" stroke="#1E273B" stroke-width="1"/>
+
+    <!-- Row 4: Quality & Ops -->
+    <g transform="translate(0, 159)">
+      <circle cx="24" cy="14" r="3" fill="#34D399"/>
+      <text x="36" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#94A3B8">Quality &amp; Ops</text>
+
+      <rect x="164" y="0" width="62" height="28" rx="14" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="195" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D1FAE5">Vitest</text>
+
+      <rect x="234" y="0" width="112" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="290" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">GitHub Actions</text>
+
+      <rect x="354" y="0" width="166" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="437" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Static Security Auditing</text>
+
+      <rect x="528" y="0" width="52" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="554" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Zod</text>
+
+      <rect x="588" y="0" width="48" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="612" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Git</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="858" height="204" rx="16" fill="none" stroke="url(#stackBorder)" stroke-width="1"/>
+</svg>

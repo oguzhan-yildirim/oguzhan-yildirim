@@ -1,0 +1,55 @@
+name: Update GitHub Profile SVGs
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'assets/generated/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-svgs
+  cancel-in-progress: true
+
+jobs:
+  refresh-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate live stats and languages SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/generate-stats.mjs
+
+      - name: Generate dark obsidian contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake.svg?palette=github-dark&color_snake=#E8743B&color_dots=#161b22,#1e3a5f,#0284c7,#38bdf8,#E8743B
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if [ -n "$(git status --porcelain assets/generated)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/generated/stats.svg assets/generated/langs.svg assets/generated/snake.svg
+            git commit -m "chore: refresh live profile stats & snake [skip ci]"
+            git push
+          else
+            echo "No changes to generated SVGs."
+          fi
