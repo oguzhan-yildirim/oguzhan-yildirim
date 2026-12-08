@@ -4,7 +4,7 @@
 
 <br />
 
-<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 5 open-source MCP Apps" /></a>
+<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 6 open-source MCP Apps" /></a>
 
 <br />
 <br />
@@ -39,11 +39,11 @@
 
 <br />
 
-<a href="https://github.com/oguzhan-yildirim/find-my-skill"><img width="32%" src="./assets/card-find-my-skill.svg" alt="find-my-skill — Skill Registry MCP App" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/mcp-xray"><img width="32%" src="./assets/card-mcp-xray.svg" alt="mcp-xray — Context Profiler & Security Auditor" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/agent-blackbox"><img width="32%" src="./assets/card-agent-blackbox.svg" alt="agent-blackbox — AI Agent Session Flight Recorder" /></a>
+<a href="https://github.com/oguzhan-yildirim/zhann"><img width="32%" src="./assets/card-zhann.svg" alt="zhann — Visual Agent Canvas &amp; Blind Jury Conductor" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/mcp-xray"><img width="32%" src="./assets/card-mcp-xray.svg" alt="mcp-xray — Context Profiler &amp; Security Auditor" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/agent-blackbox"><img width="32%" src="./assets/card-agent-blackbox.svg" alt="agent-blackbox — AI Agent Session Flight Recorder" /></a>
 
 <br />
 
-<a href="https://github.com/oguzhan-yildirim/skill-doctor"><img width="32%" src="./assets/card-skill-doctor.svg" alt="skill-doctor — AI Agent Skill & Rule Conflict Linter" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/mcp-switchboard"><img width="32%" src="./assets/card-mcp-switchboard.svg" alt="mcp-switchboard — MCP Profile Switcher & Cross-Agent Sync" /></a>
+<a href="https://github.com/oguzhan-yildirim/skill-doctor"><img width="32%" src="./assets/card-skill-doctor.svg" alt="skill-doctor — AI Agent Skill &amp; Rule Conflict Linter" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/find-my-skill"><img width="32%" src="./assets/card-find-my-skill.svg" alt="find-my-skill — Skill Registry MCP App" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/mcp-switchboard"><img width="32%" src="./assets/card-mcp-switchboard.svg" alt="mcp-switchboard — MCP Profile Switcher &amp; Cross-Agent Sync" /></a>
 
 <br />
 <br />
@@ -78,7 +78,7 @@
 
 <br />
 
-<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 5 open-source MCP Apps" /></a>
+<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 6 open-source MCP Apps" /></a>
 
 <br />
 <br />
