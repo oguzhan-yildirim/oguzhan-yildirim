@@ -38,7 +38,7 @@
     <circle cx="28" cy="24" r="6" fill="url(#langsDotGlow)"/>
     <circle cx="28" cy="24" r="2.6" fill="#38BDF8"/>
     <text x="39" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.2" fill="#94A3B8">LANGUAGE DISTRIBUTION</text>
-    <text x="836" y="27.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">1.95 MB across 7 repos · updated 2026-12-11 UTC</text>
+    <text x="836" y="27.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">1.95 MB across 7 repos · updated 2026-12-12 UTC</text>
 
     <!-- Stacked rounded bar -->
     <rect x="24" y="44" width="812" height="14" rx="7" fill="#161F33"/>
