@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 138" width="860" height="138" role="img" aria-label="cinezhann — Cut-Paper Animated Film Engine (Three.js, OfflineAudioContext, 36 Style Recipes)">
+  <defs>
+    <clipPath id="cCineClip">
+      <rect x="1" y="1" width="858" height="136" rx="16"/>
+    </clipPath>
+    <clipPath id="stageClip">
+      <rect x="0" y="0" width="174" height="102" rx="12"/>
+    </clipPath>
+    <linearGradient id="cCineBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="55%" stop-color="#151320"/>
+      <stop offset="100%" stop-color="#19141C"/>
+    </linearGradient>
+    <linearGradient id="cCineBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.54"/>
+      <stop offset="45%" stop-color="#2A2C3D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="cCineTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="42%" stop-color="#E8743B" stop-opacity="0.45"/>
+      <stop offset="78%" stop-color="#FB7185" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cCineWarm" cx="0.12" cy="0.14" r="0.55">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cCineRose" cx="0.88" cy="0.82" r="0.48">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cCineDot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stageBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B213A"/>
+      <stop offset="100%" stop-color="#171423"/>
+    </linearGradient>
+    <linearGradient id="stageMid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8743B" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="stageFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.68"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cCineClip)">
+    <rect x="0" y="0" width="860" height="138" fill="url(#cCineBg)"/>
+    <rect x="0" y="0" width="860" height="138" fill="url(#cCineWarm)"/>
+    <rect x="0" y="0" width="860" height="138" fill="url(#cCineRose)"/>
+    <line x1="20" y1="1.5" x2="540" y2="1.5" stroke="url(#cCineTop)" stroke-width="1.4"/>
+
+    <!-- Eyebrow -->
+    <circle cx="26" cy="24" r="7" fill="url(#cCineDot)"/>
+    <circle cx="26" cy="24" r="2.8" fill="#F59E0B"/>
+    <text x="38" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#F59E0B">CREATIVE CODE · FILM ENGINE</text>
+
+    <!-- Title + Version -->
+    <text x="22" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">cinezhann</text>
+    <rect x="128" y="40" width="52" height="20" rx="10" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="154" y="53.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600" fill="#FDE68A">v0.6.0</text>
+
+    <!-- 2-line description (pixel-safe before x=664) -->
+    <text x="22" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#A3B0C7">Deterministic cut-paper animated film engine from Nano Banana 3 stills — Three.js</text>
+    <text x="22" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#A3B0C7">camera &amp; pose rig, -14 LUFS audio mastering, 44 CC0 instruments &amp; 36 style recipes.</text>
+
+    <!-- Bottom tags -->
+    <rect x="22" y="106" width="66" height="21" rx="10.5" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="55" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#FDE68A">Three.js</text>
+
+    <rect x="95" y="106" width="58" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+    <text x="124" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">FFmpeg</text>
+
+    <rect x="160" y="106" width="76" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+    <text x="198" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">36 Styles</text>
+
+    <rect x="243" y="106" width="62" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+    <text x="274" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">6 Films</text>
+
+    <rect x="312" y="106" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="348" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A7F3D0">55 Tests</text>
+
+    <!-- Right miniature cut-paper diorama stage art -->
+    <g transform="translate(664, 18)">
+      <g clip-path="url(#stageClip)">
+        <rect x="0" y="0" width="174" height="102" fill="url(#stageBack)"/>
+        <circle cx="136" cy="28" r="20" fill="#F59E0B" fill-opacity="0.18"/>
+        <circle cx="136" cy="28" r="13" fill="#FDE68A" fill-opacity="0.9"/>
+        <path d="M 0 72 Q 38 42 78 62 T 174 54 L 174 102 L 0 102 Z" fill="#1E1B32"/>
+        <path d="M 0 82 Q 52 54 102 74 T 174 68 L 174 102 L 0 102 Z" fill="url(#stageMid)"/>
+        <path d="M 0 92 Q 48 74 96 88 T 174 82 L 174 102 L 0 102 Z" fill="url(#stageFront)"/>
+        <rect x="8" y="8" width="46" height="16" rx="8" fill="#0D1119" fill-opacity="0.76" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="0.9"/>
+        <text x="31" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" fill="#FDE68A">16:9 ↗</text>
+      </g>
+      <rect x="0.5" y="0.5" width="173" height="101" rx="11.5" fill="none" stroke="#33415C" stroke-width="1"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="858" height="136" rx="16" fill="none" stroke="url(#cCineBorder)" stroke-width="1"/>
+</svg>

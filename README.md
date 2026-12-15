@@ -4,7 +4,7 @@
 
 <br />
 
-<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 6 open-source MCP Apps" /></a>
+<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 7 open-source MIT repos" /></a>
 
 <br />
 <br />
@@ -46,6 +46,14 @@
 <a href="https://github.com/oguzhan-yildirim/skill-doctor"><img width="32%" src="./assets/card-skill-doctor.svg" alt="skill-doctor — AI Agent Skill &amp; Rule Conflict Linter" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/find-my-skill"><img width="32%" src="./assets/card-find-my-skill.svg" alt="find-my-skill — Skill Registry MCP App" /></a>&nbsp;<a href="https://github.com/oguzhan-yildirim/mcp-switchboard"><img width="32%" src="./assets/card-mcp-switchboard.svg" alt="mcp-switchboard — MCP Profile Switcher &amp; Cross-Agent Sync" /></a>
 
 <br />
+
+<a href="https://github.com/oguzhan-yildirim/cinezhann"><img width="100%" src="./assets/card-cinezhann-wide.svg" alt="cinezhann — Cut-Paper Animated Film Engine (Three.js, OfflineAudioContext, 36 Style Recipes)" /></a>
+
+<br />
+
+<a href="https://x.com/claudenciaga/status/2130545147335020750"><img width="100%" src="./assets/card-article-zhann.svg" alt="Featured Article on X — My AI Agent Took 67 Revisions to Model One 3D Arena — So I Built a Visual Canvas With Blind Judges" /></a>
+
+<br />
 <br />
 
 <img width="100%" src="./assets/sec-activity.svg" alt="Activity & languages" />
@@ -78,7 +86,7 @@
 
 <br />
 
-<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 6 open-source MCP Apps" /></a>
+<a href="https://oguzhan-yildirim.github.io"><img width="31.5%" src="./assets/btn-portfolio.svg" alt="Portfolio — oguzhan-yildirim.github.io" /></a>&nbsp;&nbsp;<a href="https://x.com/claudenciaga"><img width="31.5%" src="./assets/btn-x.svg" alt="X / Twitter — @claudenciaga" /></a>&nbsp;&nbsp;<a href="https://github.com/oguzhan-yildirim?tab=repositories"><img width="31.5%" src="./assets/btn-github.svg" alt="Repositories — 7 open-source MIT repos" /></a>
 
 <br />
 <br />

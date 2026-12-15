@@ -49,6 +49,9 @@
 
       <rect x="594" y="0" width="58" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
       <text x="623" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Bash</text>
+
+      <rect x="660" y="0" width="66" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="693" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Python</text>
     </g>
 
     <line x1="22" y1="58" x2="838" y2="58" stroke="#1E273B" stroke-width="1"/>
@@ -98,6 +101,12 @@
 
       <rect x="546" y="0" width="102" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
       <text x="597" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">SVG Systems</text>
+
+      <rect x="656" y="0" width="74" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="693" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">Three.js</text>
+
+      <rect x="738" y="0" width="70" height="28" rx="14" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+      <text x="773" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#D4DEEE">FFmpeg</text>
     </g>
 
     <line x1="22" y1="150" x2="838" y2="150" stroke="#1E273B" stroke-width="1"/>

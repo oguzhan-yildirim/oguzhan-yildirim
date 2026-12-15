@@ -75,9 +75,9 @@
       <text x="214" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#E8743B">about me</text>
       <text x="214" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">I build the missing layer for AI coding agents</text>
 
-      <text x="214" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">I build interactive MCP Apps, static security scanners, session flight recorders,</text>
-      <text x="214" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">and cross-agent config profilers for Antigravity, Claude Code, Cursor &amp; Codex.</text>
-      <text x="214" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">Focused on local-first execution, zero telemetry, and clean developer ergonomics.</text>
+      <text x="214" y="87" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">I build visual multi-agent conductors, interactive MCP Apps, static security scanners,</text>
+      <text x="214" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">session flight recorders, and deterministic cut-paper film engines for Claude Code,</text>
+      <text x="214" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.6" fill="#9BA9C2">Antigravity, Cursor, Codex &amp; Gemini CLI — local-first, tested, and zero telemetry.</text>
 
       <!-- 4 Bottom Pill Badges -->
       <!-- Pill 1: Turkey · remote -->
@@ -94,18 +94,18 @@
         <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">Local-first · zero telemetry</text>
       </g>
 
-      <!-- Pill 3: Antigravity · Claude · Cursor · Codex -->
+      <!-- Pill 3: 7 MIT repos · 309+ tests -->
       <g transform="translate(510, 140)">
-        <rect x="0" y="0" width="234" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
+        <rect x="0" y="0" width="166" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
         <circle cx="13" cy="12.5" r="2.6" fill="#38BDF8"/>
-        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">Antigravity · Claude · Cursor · Codex</text>
+        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">7 MIT repos · 309+ tests</text>
       </g>
 
-      <!-- Pill 4: TR · EN -->
-      <g transform="translate(752, 140)">
-        <rect x="0" y="0" width="74" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
+      <!-- Pill 4: Glama A · npm -->
+      <g transform="translate(684, 140)">
+        <rect x="0" y="0" width="110" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
         <circle cx="13" cy="12.5" r="2.6" fill="#F59E0B"/>
-        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">TR · EN</text>
+        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">Glama A · npm</text>
       </g>
     </g>
   </g>
