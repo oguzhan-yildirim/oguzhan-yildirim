@@ -43,16 +43,16 @@
     <!-- Stacked rounded bar -->
     <rect x="24" y="44" width="812" height="14" rx="7" fill="#161F33"/>
     <g clip-path="url(#langBarClip)">
-      <rect x="24.00" y="44" width="529.12" height="14" fill="#38BDF8"/>
+      <rect x="24.00" y="44" width="529.11" height="14" fill="#38BDF8"/>
 
-      <rect x="553.12" y="44" width="107.98" height="14" fill="#60A5FA"/>
-<rect x="552.37" y="44" width="1.5" height="14" fill="#0D1119"/>
-      <rect x="661.10" y="44" width="70.20" height="14" fill="#E8743B"/>
-<rect x="660.35" y="44" width="1.5" height="14" fill="#0D1119"/>
+      <rect x="553.11" y="44" width="107.98" height="14" fill="#60A5FA"/>
+<rect x="552.36" y="44" width="1.5" height="14" fill="#0D1119"/>
+      <rect x="661.09" y="44" width="70.19" height="14" fill="#E8743B"/>
+<rect x="660.34" y="44" width="1.5" height="14" fill="#0D1119"/>
       <rect x="731.29" y="44" width="67.79" height="14" fill="#F59E0B"/>
 <rect x="730.54" y="44" width="1.5" height="14" fill="#0D1119"/>
-      <rect x="799.08" y="44" width="36.92" height="14" fill="#94A3B8"/>
-<rect x="798.33" y="44" width="1.5" height="14" fill="#0D1119"/>
+      <rect x="799.07" y="44" width="36.93" height="14" fill="#94A3B8"/>
+<rect x="798.32" y="44" width="1.5" height="14" fill="#0D1119"/>
     </g>
     <rect x="24" y="44" width="812" height="14" rx="7" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
