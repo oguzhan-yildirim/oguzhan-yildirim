@@ -21,9 +21,9 @@ const OUT_DIR = path.join(ROOT_DIR, 'assets', 'generated');
 const USERNAME = process.env.GITHUB_USERNAME || 'oguzhan-yildirim';
 const TOKEN = process.env.GITHUB_TOKEN || '';
 
-// Verified engineering metrics across the 5-repo open-source MCP App suite
-const VERIFIED_AUTOMATED_TESTS = 48;
-const VERIFIED_MCP_TOOLS = 47;
+// Verified engineering metrics across the 7-repo open-source suite (6 MCP Apps + cinezhann)
+const VERIFIED_AUTOMATED_TESTS = 389;
+const VERIFIED_MCP_TOOLS = 40;
 
 const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif";
 const MONO = 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
