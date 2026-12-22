@@ -22,7 +22,7 @@ const USERNAME = process.env.GITHUB_USERNAME || 'oguzhan-yildirim';
 const TOKEN = process.env.GITHUB_TOKEN || '';
 
 // Verified engineering metrics across the 7-repo open-source suite (6 MCP Apps + cinezhann)
-const VERIFIED_AUTOMATED_TESTS = 389;
+const VERIFIED_AUTOMATED_TESTS = 676;
 const VERIFIED_MCP_TOOLS = 40;
 
 const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif";
