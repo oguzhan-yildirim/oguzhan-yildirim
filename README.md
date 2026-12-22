@@ -51,6 +51,10 @@
 
 <br />
 
+<a href="https://oguzhan-yildirim.github.io/zhann/"><img width="48.8%" src="./assets/btn-live-zhann.svg" alt="Try zhann Studio Live in Browser — 67-rev blind-jury sandbox" /></a>&nbsp;&nbsp;<a href="https://oguzhan-yildirim.github.io/cinezhann/"><img width="48.8%" src="./assets/btn-live-cinezhann.svg" alt="Try cinezhann 3D WebGL2 Stage Live — Orbit parallax layers in browser" /></a>
+
+<br />
+
 <a href="https://x.com/claudenciaga/status/2130545147335020750"><img width="100%" src="./assets/card-article-zhann.svg" alt="Featured Article on X — My AI Agent Took 67 Revisions to Model One 3D Arena — So I Built a Visual Canvas With Blind Judges" /></a>
 
 <br />

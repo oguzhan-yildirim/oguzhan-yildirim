@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 64" width="400" height="64" role="img" aria-label="Try zhann Studio Live in Browser — 67-rev blind-jury sandbox">
+  <defs>
+    <clipPath id="btnZhClip">
+      <rect x="1" y="1" width="398" height="62" rx="14"/>
+    </clipPath>
+    <linearGradient id="btnZhBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E101A"/>
+      <stop offset="100%" stop-color="#14182A"/>
+    </linearGradient>
+    <linearGradient id="btnZhBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9B8CFF" stop-opacity="0.6"/>
+      <stop offset="55%" stop-color="#3DD6C4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#242C3D" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="btnZhAura" cx="0.12" cy="0.22" r="0.65">
+      <stop offset="0%" stop-color="#9B8CFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#9B8CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#btnZhClip)">
+    <rect x="0" y="0" width="400" height="64" fill="url(#btnZhBg)"/>
+    <rect x="0" y="0" width="400" height="64" fill="url(#btnZhAura)"/>
+
+    <rect x="14" y="14" width="36" height="36" rx="10" fill="#9B8CFF" fill-opacity="0.15" stroke="#9B8CFF" stroke-opacity="0.42" stroke-width="1"/>
+    <polygon points="28,24 28,40 40,32" fill="#9B8CFF"/>
+    <circle cx="43" cy="20" r="2.6" fill="#3DD6C4"/>
+
+    <text x="62" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F3F6FC">Try zhann Studio Live</text>
+    <text x="62" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#8B98B1">zero-install · 67-rev run · 5-host compiler</text>
+
+    <rect x="314" y="21" width="44" height="22" rx="11" fill="#3DD6C4" fill-opacity="0.14" stroke="#3DD6C4" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="336" y="35.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#3DD6C4">LIVE</text>
+    <path d="M 374 36 L 382 28 M 376 28 L 382 28 L 382 34" fill="none" stroke="#9B8CFF" stroke-opacity="0.9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="1" y="1" width="398" height="62" rx="14" fill="none" stroke="url(#btnZhBorder)" stroke-width="1"/>
+</svg>
