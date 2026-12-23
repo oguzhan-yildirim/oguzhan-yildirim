@@ -38,21 +38,21 @@
     <circle cx="28" cy="24" r="6" fill="url(#langsDotGlow)"/>
     <circle cx="28" cy="24" r="2.6" fill="#38BDF8"/>
     <text x="39" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.2" fill="#94A3B8">LANGUAGE DISTRIBUTION</text>
-    <text x="836" y="27.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">3.84 MB across 8 repos · updated 2026-12-23 UTC</text>
+    <text x="836" y="27.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">3.85 MB across 8 repos · updated 2026-12-23 UTC</text>
 
     <!-- Stacked rounded bar -->
     <rect x="24" y="44" width="812" height="14" rx="7" fill="#161F33"/>
     <g clip-path="url(#langBarClip)">
-      <rect x="24.00" y="44" width="362.08" height="14" fill="#38BDF8"/>
+      <rect x="24.00" y="44" width="363.04" height="14" fill="#38BDF8"/>
 
-      <rect x="386.08" y="44" width="192.06" height="14" fill="#FB7185"/>
-<rect x="385.33" y="44" width="1.5" height="14" fill="#0D1119"/>
-      <rect x="578.15" y="44" width="113.03" height="14" fill="#F59E0B"/>
-<rect x="577.40" y="44" width="1.5" height="14" fill="#0D1119"/>
-      <rect x="691.18" y="44" width="92.76" height="14" fill="#60A5FA"/>
-<rect x="690.43" y="44" width="1.5" height="14" fill="#0D1119"/>
-      <rect x="783.94" y="44" width="52.06" height="14" fill="#94A3B8"/>
-<rect x="783.19" y="44" width="1.5" height="14" fill="#0D1119"/>
+      <rect x="387.04" y="44" width="191.82" height="14" fill="#FB7185"/>
+<rect x="386.29" y="44" width="1.5" height="14" fill="#0D1119"/>
+      <rect x="578.87" y="44" width="112.67" height="14" fill="#F59E0B"/>
+<rect x="578.12" y="44" width="1.5" height="14" fill="#0D1119"/>
+      <rect x="691.53" y="44" width="92.46" height="14" fill="#60A5FA"/>
+<rect x="690.78" y="44" width="1.5" height="14" fill="#0D1119"/>
+      <rect x="783.99" y="44" width="52.01" height="14" fill="#94A3B8"/>
+<rect x="783.24" y="44" width="1.5" height="14" fill="#0D1119"/>
     </g>
     <rect x="24" y="44" width="812" height="14" rx="7" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 
@@ -61,15 +61,15 @@
       <rect x="0" y="0" width="154" height="44" rx="10" fill="#121929" fill-opacity="0.88" stroke="#222C40" stroke-width="1"/>
       <circle cx="14" cy="16" r="3.4" fill="#38BDF8"/>
       <text x="24" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#E6EDF7">TypeScript</text>
-      <text x="14" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.4" font-weight="600" fill="#38BDF8">44.6%</text>
-      <text x="142" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#6F7E99">1.71 MB</text>
+      <text x="14" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.4" font-weight="600" fill="#38BDF8">44.7%</text>
+      <text x="142" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#6F7E99">1.72 MB</text>
     </g>
     <g transform="translate(188, 72)">
       <rect x="0" y="0" width="154" height="44" rx="10" fill="#121929" fill-opacity="0.88" stroke="#222C40" stroke-width="1"/>
       <circle cx="14" cy="16" r="3.4" fill="#FB7185"/>
       <text x="24" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#E6EDF7">HTML</text>
-      <text x="14" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.4" font-weight="600" fill="#FB7185">23.7%</text>
-      <text x="142" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#6F7E99">908.0 KB</text>
+      <text x="14" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.4" font-weight="600" fill="#FB7185">23.6%</text>
+      <text x="142" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#6F7E99">909.8 KB</text>
     </g>
     <g transform="translate(352, 72)">
       <rect x="0" y="0" width="154" height="44" rx="10" fill="#121929" fill-opacity="0.88" stroke="#222C40" stroke-width="1"/>
@@ -90,7 +90,7 @@
       <circle cx="14" cy="16" r="3.4" fill="#94A3B8"/>
       <text x="24" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#E6EDF7">Other</text>
       <text x="14" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.4" font-weight="600" fill="#94A3B8">6.4%</text>
-      <text x="142" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#6F7E99">246.2 KB</text>
+      <text x="142" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#6F7E99">246.7 KB</text>
     </g>
   </g>
 
