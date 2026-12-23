@@ -94,11 +94,11 @@
         <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">Local-first · zero telemetry</text>
       </g>
 
-      <!-- Pill 3: 7 MIT repos · 676 tests -->
+      <!-- Pill 3: 7 MIT repos · 681 tests -->
       <g transform="translate(510, 140)">
         <rect x="0" y="0" width="166" height="25" rx="12.5" fill="#131B2C" stroke="#263147" stroke-width="1"/>
         <circle cx="13" cy="12.5" r="2.6" fill="#38BDF8"/>
-        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">7 MIT repos · 676 tests</text>
+        <text x="23" y="16.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D4DEEE">7 MIT repos · 681 tests</text>
       </g>
 
       <!-- Pill 4: Glama A · npm -->
