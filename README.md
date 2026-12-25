@@ -60,6 +60,15 @@
 <br />
 <br />
 
+<img width="100%" src="./assets/sec-upstream.svg" alt="Upstream contributions" />
+
+<br />
+
+<a href="https://github.com/punkpeye/fastmcp/pull/739"><img width="32%" src="./assets/pr-fastmcp-739.svg" alt="punkpeye/fastmcp #739 — Merged and released in v4.30.43" /></a>&nbsp;<a href="https://github.com/punkpeye/fastmcp/pull/747"><img width="32%" src="./assets/pr-fastmcp-747.svg" alt="punkpeye/fastmcp #747 — Open with 3/3 CI green" /></a>&nbsp;<a href="https://github.com/modelcontextprotocol/ext-apps/pull/919"><img width="32%" src="./assets/pr-ext-apps-919.svg" alt="modelcontextprotocol/ext-apps #919 — Open official MCP Apps SDK fix" /></a>
+
+<br />
+<br />
+
 <img width="100%" src="./assets/sec-activity.svg" alt="Activity & languages" />
 
 <br />
