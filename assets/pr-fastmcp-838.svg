@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 146" width="276" height="146" role="img" aria-label="punkpeye/fastmcp #838 — Open OpenAPI path traversal security fix">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 146" width="276" height="146" role="img" aria-label="punkpeye/fastmcp #838 — Merged and released in v4.34.0">
   <defs>
     <clipPath id="pr838Clip"><rect x="1" y="1" width="274" height="144" rx="15"/></clipPath>
     <linearGradient id="pr838Bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0D1119"/>
-      <stop offset="100%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#101B21"/>
     </linearGradient>
     <linearGradient id="pr838Border" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.54"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.58"/>
       <stop offset="48%" stop-color="#242C3D" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.32"/>
     </linearGradient>
     <radialGradient id="pr838Aura" cx="0.14" cy="0.1" r="0.65">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.19"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -20,9 +20,9 @@
     <rect x="0" y="0" width="276" height="146" fill="url(#pr838Bg)"/>
     <rect x="0" y="0" width="276" height="146" fill="url(#pr838Aura)"/>
 
-    <circle cx="22" cy="22" r="3" fill="#38BDF8"/>
-    <text x="32" y="25.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" font-weight="700" letter-spacing="1.0" fill="#38BDF8">OPEN · SECURITY FIX</text>
-    <path d="M 248 25 L 256 17 M 250 17 L 256 17 L 256 23" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="22" cy="22" r="3" fill="#34D399"/>
+    <text x="32" y="25.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" font-weight="700" letter-spacing="1.0" fill="#34D399">MERGED · v4.34.0</text>
+    <path d="M 248 25 L 256 17 M 250 17 L 256 17 L 256 23" fill="none" stroke="#34D399" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 
     <text x="18" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.2" font-weight="700" fill="#F8FAFC">punkpeye/fastmcp #838</text>
 
@@ -31,8 +31,8 @@
 
     <line x1="18" y1="103" x2="258" y2="103" stroke="#1E273B" stroke-width="1"/>
 
-    <rect x="18" y="112" width="76" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
-    <text x="56" y="125.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600" fill="#BAE6FD">Security</text>
+    <rect x="18" y="112" width="76" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="56" y="125.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600" fill="#A7F3D0">Released</text>
 
     <rect x="100" y="112" width="90" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
     <text x="145" y="125.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#C4D0E3">OpenAPI</text>
