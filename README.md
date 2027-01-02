@@ -68,7 +68,11 @@
 
 <br />
 
-<a href="https://github.com/rohitg00/awesome-claude-code-toolkit/pull/1470"><img width="32%" src="./assets/pr-awesome-1470.svg" alt="rohitg00/awesome-claude-code-toolkit #1470 — Merged" /></a>&nbsp;<a href="https://github.com/modelcontextprotocol/ext-apps/pull/919"><img width="32%" src="./assets/pr-ext-apps-919.svg" alt="modelcontextprotocol/ext-apps #919 — Open official MCP Apps SDK fix" /></a>&nbsp;<a href="https://github.com/modelcontextprotocol/ext-apps/pull/929"><img width="32%" src="./assets/pr-ext-apps-929.svg" alt="modelcontextprotocol/ext-apps #929 — Open official MCP Apps SDK AppBridge fix" /></a>
+<a href="https://github.com/punkpeye/fastmcp/pull/847"><img width="32%" src="./assets/pr-fastmcp-847.svg" alt="punkpeye/fastmcp #847 — Open CWE-601/352 security fix (3/3 CI green)" /></a>&nbsp;<a href="https://github.com/modelcontextprotocol/ext-apps/pull/919"><img width="32%" src="./assets/pr-ext-apps-919.svg" alt="modelcontextprotocol/ext-apps #919 — Open official MCP Apps SDK fix" /></a>&nbsp;<a href="https://github.com/modelcontextprotocol/ext-apps/pull/929"><img width="32%" src="./assets/pr-ext-apps-929.svg" alt="modelcontextprotocol/ext-apps #929 — Open official MCP Apps SDK AppBridge fix" /></a>
+
+<br />
+
+<a href="https://github.com/rohitg00/awesome-claude-code-toolkit/pull/1470"><img width="32%" src="./assets/pr-awesome-1470.svg" alt="rohitg00/awesome-claude-code-toolkit #1470 — Merged" /></a>&nbsp;<a href="https://github.com/VoltAgent/awesome-claude-code-subagents/pull/388"><img width="32%" src="./assets/pr-voltagent-388.svg" alt="VoltAgent/awesome-claude-code-subagents #388 — blind-jury-reviewer subagent" /></a>
 
 <br />
 <br />

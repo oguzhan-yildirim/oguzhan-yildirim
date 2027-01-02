@@ -78,11 +78,11 @@
     <rect x="160" y="106" width="76" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
     <text x="198" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">36 Styles</text>
 
-    <rect x="243" y="106" width="62" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
-    <text x="274" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">9 Films</text>
+    <rect x="243" y="106" width="66" height="21" rx="10.5" fill="#141C2E" stroke="#28344B" stroke-width="1"/>
+    <text x="276" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C4D0E3">10 Films</text>
 
-    <rect x="312" y="106" width="80" height="21" rx="10.5" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
-    <text x="352" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A7F3D0">342 Tests</text>
+    <rect x="316" y="106" width="80" height="21" rx="10.5" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="356" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A7F3D0">342 Tests</text>
 
     <!-- Right miniature cut-paper diorama stage art -->
     <g transform="translate(664, 18)">
